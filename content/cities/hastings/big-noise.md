@@ -1,5 +1,5 @@
 ---
 title: "Big Noise"
 url: /hastings/big-noise/
-shop: shop
+shop: car parts
 ---
